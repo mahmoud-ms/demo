@@ -1,3 +1,7 @@
+bonjorrrrrrrrrrr
+
+
+
 package com.example.examentp.controller;
 
 import com.example.examentp.model.AuthRequest;
@@ -30,5 +34,20 @@ public class AuthController {
                         request.getPassword()));
 
         return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+        return jwtUtil.generateToken(request.getUsername());
+
+
+
     }
 }
